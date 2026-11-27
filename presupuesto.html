@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Presupuesto - CRIPTA.MC</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+  <header>
+    <a href="index.html" class="logo">CRIPTA.MC</a>
+    <nav>
+      <ul>
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="servicios.html">Servicios</a></li>
+        <li><a href="galeria.html">Galería</a></li>
+        <li><a href="presupuesto.html">Presupuesto</a></li>
+        <li><a href="innerhtml.html">innerHTML</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <h1>Pedir Presupuesto</h1>
+      <p>Completá el formulario y te respondemos por WhatsApp al instante.</p>
+    </section>
+
+    <div class="form-container">
+      <form id="form-presupuesto" onsubmit="enviarPresupuesto(event)">
+        <div class="form-group">
+          <label for="nombre">👤 Nombre completo *</label>
+          <input type="text" id="nombre" placeholder="Ej: Juan Pérez" required>
+        </div>
+
+        <div class="form-group">
+          <label for="telefono">📞 Teléfono *</label>
+          <input type="tel" id="telefono" placeholder="Ej: 0981 123 456" required>
+        </div>
+
+        <div class="form-group">
+          <label for="modelo">📱 Modelo de celular *</label>
+          <input type="text" id="modelo" placeholder="Ej: Samsung Galaxy A52" required>
+        </div>
+
+        <div class="form-group">
+          <label for="servicio">🛠️ Tipo de servicio *</label>
+          <select id="servicio" required>
+            <option value="">-- Seleccioná un servicio --</option>
+            <option value="Cambio de pantalla">Cambio de pantalla</option>
+            <option value="Cambio de batería">Cambio de batería</option>
+            <option value="Reparación de carga">Reparación de carga</option>
+            <option value="Reparación de cámara">Reparación de cámara</option>
+            <option value="Liberación de equipo">Liberación de equipo</option>
+            <option value="Limpieza interna">Limpieza interna</option>
+            <option value="Otro">Otro (especificar abajo)</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label>⚡ Urgencia</label>
+          <div class="radio-group">
+            <label><input type="radio" name="urgencia" value="Normal" checked> Normal</label>
+            <label><input type="radio" name="urgencia" value="Urgente"> Urgente</label>
+            <label><input type="radio" name="urgencia" value="Para hoy"> Para hoy</label>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="problema">📝 Describí el problema *</label>
+          <textarea id="problema" placeholder="Contanos qué le pasa a tu celular..." required></textarea>
+        </div>
+
+        <div class="form-group check-group">
+          <input type="checkbox" id="acepta" required>
+          <label for="acepta">Acepto que me contacten por WhatsApp</label>
+        </div>
+
+        <div style="text-align: center;">
+          <button type="submit" class="btn btn-whatsapp">💬 Enviar por WhatsApp</button>
+        </div>
+      </form>
+
+      <div id="resultado" class="resultado" style="display: block;">
+        <p style="color: var(--texto-suave);">Completá el formulario para ver el resumen acá.</p>
+      </div>
+    </div>
+
+    <h2 class="section-title azul" style="color: var(--azul);">¿Preferís escribirnos directo?</h2>
+    <div style="text-align: center; margin: 1rem 0 2rem;">
+      <a href="https://wa.me/5953834325665?text=Hola%20CRIPTA.MC%2C%20quiero%20un%20presupuesto" target="_blank"
+        class="btn btn-whatsapp">
+        💬 Abrir WhatsApp: 3834-325665
+      </a>
+    </div>
+  </main>
+
+  <footer>
+    <p><strong>CRIPTA.MC</strong> — Servicio Técnico de Celulares</p>
+    <p>📞 WhatsApp: <a href="https://wa.me/5953834325665" target="_blank">3834-325665</a></p>
+    <p>&copy; 2025 CRIPTA.MC. Todos los derechos reservados.</p>
+  </footer>
+
+  <a href="https://wa.me/5953834325665" target="_blank" class="whatsapp-float" title="Escribinos por WhatsApp">💬</a>
+
+  <script src="script.js"></script>
+</body>
+
+</html>

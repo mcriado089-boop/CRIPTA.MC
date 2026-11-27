@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>innerHTML - CRIPTA.MC</title>
+  <link rel="stylesheet" href="styles.css">
+  </ head>
+
+<body>
+
+  <header>
+    <a href="index.html" class="logo">CRIPTA.MC</a>
+    <nav>
+      <ul>
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="servicios.html">Servicios</a></li>
+        <li><a href="galeria.html">Galería</a></li>
+        <li><a href="presupuesto.html">Presupuesto</a></li>
+        <li><a href="innerhtml.html">innerHTML</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <h1>Demostración de innerHTML</h1>
+      <p>Esta página muestra el uso de <code style="color: var(--naranja);">innerHTML</code> para modificar el contenido
+        dinámicamente.</p>
+    </section>
+
+    <!-- DEMO 1: Saludo dinámico -->
+    <div class="demo-box">
+      <h3>1. Saludo Dinámico</h3>
+      <p style="color: var(--texto-suave); margin-bottom: 1rem;">
+        Escribí tu nombre y presioná el botón. El contenido se inserta con <code>innerHTML</code>.
+      </p>
+      <div class="form-group">
+        <input type="text" id="nombre-demo" placeholder="Escribí tu nombre...">
+      </div>
+      <button class="btn btn-naranja" onclick="mostrarSaludo()">Mostrar Saludo</button>
+      <div id="salida-saludo" class="resultado">
+        <p style="color: var(--texto-suave);">Acá aparecerá tu saludo...</p>
+      </div>
+    </div>
+
+    <!-- DEMO 2: Contador -->
+    <div class="demo-box">
+      <h3>2. Contador Interactivo</h3>
+      <p style="color: var(--texto-suave); margin-bottom: 1rem;">
+        Cada clic actualiza el HTML interno del contenedor.
+      </p>
+      <button class="btn btn-verde" onclick="sumarContador()">➕ Sumar</button>
+      <button class="btn btn-rojo" style="background: var(--rojo);" onclick="resetContador()">🔄 Reiniciar</button>
+      <div id="salida-contador" class="resultado">
+        <p>Contador: 0</p>
+      </div>
+    </div>
+
+    <!-- DEMO 3: Tarjetas dinámicas -->
+    <div class="demo-box">
+      <h3>3. Generador de Tarjetas</h3>
+      <p style="color: var(--texto-suave); margin-bottom: 1rem;">
+        Cada clic agrega una tarjeta nueva usando <code>innerHTML</code> con template literals.
+      </p>
+      <button class="btn btn-azul" onclick="agregarTarjeta()">➕ Agregar Tarjeta</button>
+      <div id="contenedor-dinamico" class="cards" style="margin-top: 1rem;"></div>
+    </div>
+
+    <!-- DEMO 4: Lista dinámica -->
+    <div class="demo-box">
+      <h3>4. Lista Dinámica</h3>
+      <p style="color: var(--texto-suave); margin-bottom: 1rem;">
+        Agregá elementos a la lista. Cada uno se crea con <code>innerHTML</code>.
+      </p>
+      <div class="form-group">
+        <input type="text" id="item-lista" placeholder="Escribí un ítem...">
+      </div>
+      <button class="btn btn-naranja" onclick="agregarItemLista()">➕ Agregar a la Lista</button>
+      <ul id="lista-dinamica" class="lista" style="margin-top: 1rem;"></ul>
+    </div>
+
+    <!-- DEMO 5: Explicación -->
+    <div class="demo-box">
+      <h3>5. ¿Qué es innerHTML?</h3>
+      <p style="color: var(--texto-suave); margin-bottom: 1rem;">
+        <code>innerHTML</code> es una propiedad de los elementos HTML que permite leer o escribir
+        el contenido HTML interno de un elemento.
+      </p>
+      <pre
+        style="background: var(--bg-darker); padding: 1rem; border-radius: 8px; overflow-x: auto; color: var(--verde); border: 1px solid var(--borde);">
+// Ejemplo de uso
+const elemento = document.getElementById('miDiv');
+elemento.innerHTML = '&lt;h2&gt;Nuevo contenido&lt;/h2&gt;&lt;p&gt;Texto dinámico&lt;/p&gt;';</pre>
+      <p style="color: var(--texto-suave); margin-top: 1rem;">
+        En esta página lo usamos en: el saludo, el contador, las tarjetas, la lista y el resumen del formulario de
+        presupuesto.
+      </p>
+    </div>
+
+    <div style="text-align: center; margin: 2rem 0;">
+      <a href="presupuesto.html" class="btn btn-naranja">Probar Formulario</a>
+      <a href="index.html" class="btn btn-azul">Volver al Inicio</a>
+    </div>
+  </main>
+
+  <footer>
+    <p><strong>CRIPTA.MC</strong> — Servicio Técnico de Celulares</p>
+    <p>📞 WhatsApp: <a href="https://wa.me/5953834325665" target="_blank">3834-325665</a></p>
+    <p>&copy; 2025 CRIPTA.MC. Todos los derechos reservados.</p>
+  </footer>
+
+  <a href="https://wa.me/5953834325665" target="_blank" class="whatsapp-float" title="Escribinos por WhatsApp">💬</a>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
